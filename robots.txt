@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://komputarnipopravkiyambol.github.io/sitemap.xml
